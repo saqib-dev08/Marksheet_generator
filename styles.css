@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Helvetica, Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100%;
+    background-color: #4f7c82;
+}
+.content-card{
+    width: 100%;
+    height: 100%;
+    display: block;
+    justify-items: center;
+    margin: 128px 0 100px 0;
+}
+form{
+    background-color: rgba(255, 255, 255, 0.2);
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 29%;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px #0000001a, 0 8px 16px #0000001a;
+    padding: 36px 0 36px 0;
+}
+h1{
+    font-size: 32px;
+    line-height: 15px
+}
+span{
+    font-size: 16px;
+    font-weight: 200;
+    color:  #ccd0d5;
+    line-height: 50px;
+}
+.marks-inp{
+    border-top: 1.5px solid #ccd0d5;
+}
+.inp1{
+    margin-top: 16px;
+}
+.inputs{
+    padding: 11px;
+}
+.inputs>p{
+    font-size: 19px;
+}
+.inputs>input{
+    width: 84%;
+    height: 17px;
+    border-radius: 6px;
+    border: transparent;
+    background-color: #b8e3e9;
+    padding: 11px;
+        margin-top: 2px;
+}
+.radio-txt{
+    padding: 9px 9px 0 9px;
+    font-size: 17px;
+
+}
+.radio1, .radio2, .radio3{
+    display: flex;
+    align-self: center;
+    justify-content: space-between;
+    border: 1px solid #ccd0d5;
+    border-radius: 4px;
+    padding: 9px;
+    background: #93b1b5;
+    width: 26%;
+}
+.radio-btns{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 13px;
+}
+.submit-btn>input{
+    color: white;
+    background-color: #f77f00;
+    border: none;
+    font-size: 19px;
+    border-radius: 6px;
+    padding: 7px 45px 7px 45px;
+    margin: 11px;
+}
+.name-class{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.name-inp>span{
+    font-size: 12px;
+    color: rgb(200, 45, 45);
+    line-height: 22px;
+    position: relative;
+    display: none;
+}
+.inputs>input:focus{
+    background: #93b1b5;
+    border: 1px solid #ccd0d5;
+}
+.submit-btn>input:hover{
+    background-color: #ee7c03;
+    cursor: pointer;
+}
+.name-class{
+    margin: 5px 5px -6px 5px;
+}
+.submit-txt{
+    color: rgb(34, 102, 34);
+    display: none;
+}
+.inputs>.para{
+    color: rgb(200, 45, 45);
+    font-size: 13px;
+    line-height: 2px;
+
+}
